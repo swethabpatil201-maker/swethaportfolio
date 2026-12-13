@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="k-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#168AAD"/>
+      <stop offset="55%" stop-color="#8FD5E8"/>
+      <stop offset="100%" stop-color="#EAF6FF"/>
+    </linearGradient>
+    <linearGradient id="k-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A948A"/>
+      <stop offset="100%" stop-color="#123047"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#k-sky)"/>
+  <circle cx="635" cy="120" r="44" fill="#FFF7D6"/>
+  <!-- Palm-lined Distant Banks -->
+  <path d="M0 285 Q200 245 430 275 T800 265 L800 325 L0 325 Z" fill="#1A6B5C"/>
+  <!-- Emerald Backwaters -->
+  <rect y="300" width="800" height="220" fill="url(#k-water)"/>
+  <!-- Coconut Palms -->
+  <g stroke="#0F3D34" stroke-width="8" fill="none">
+    <path d="M90 310 Q110 210 135 145"/>
+    <path d="M705 305 Q680 215 650 155"/>
+  </g>
+  <g fill="#1F7A68">
+    <ellipse cx="135" cy="145" rx="52" ry="12" transform="rotate(-20 135 145)"/>
+    <ellipse cx="135" cy="145" rx="52" ry="12" transform="rotate(22 135 145)"/>
+    <ellipse cx="135" cy="145" rx="46" ry="11" transform="rotate(65 135 145)"/>
+    <ellipse cx="650" cy="155" rx="50" ry="12" transform="rotate(-24 650 155)"/>
+    <ellipse cx="650" cy="155" rx="50" ry="12" transform="rotate(20 650 155)"/>
+  </g>
+  <!-- Kettuvallam Houseboat -->
+  <g transform="translate(230, 275)">
+    <path d="M20 75 Q170 112 320 75 L345 55 L0 55 Z" fill="#5A3620"/>
+    <path d="M55 55 Q170 -5 285 55 Z" fill="#D8A76E"/>
+    <path d="M75 55 Q170 10 265 55 Z" fill="#E8C28E"/>
+    <rect x="115" y="34" width="32" height="20" rx="4" fill="#123047"/>
+    <rect x="165" y="34" width="32" height="20" rx="4" fill="#123047"/>
+    <rect x="215" y="34" width="26" height="20" rx="4" fill="#123047"/>
+  </g>
+  <!-- Water Ripples -->
+  <ellipse cx="400" cy="415" rx="190" ry="7" fill="#EAF6FF" opacity="0.22"/>
+  <ellipse cx="385" cy="450" rx="135" ry="5" fill="#EAF6FF" opacity="0.18"/>
+</svg>

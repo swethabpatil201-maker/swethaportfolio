@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="p-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#123047"/>
+      <stop offset="55%" stop-color="#2F80A8"/>
+      <stop offset="100%" stop-color="#FAD0B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#p-sky)"/>
+  <circle cx="610" cy="145" r="46" fill="#FFE8C2" opacity="0.9"/>
+  <!-- Eiffel Tower Silhouette -->
+  <g fill="#123047" transform="translate(320, 75)">
+    <polygon points="75,0 85,0 96,170 64,170"/>
+    <polygon points="62,170 98,170 120,260 40,260"/>
+    <polygon points="36,260 124,260 165,390 122,390 98,325 62,325 38,390 -5,390"/>
+    <rect x="52" y="168" width="56" height="10" rx="2" fill="#168AAD"/>
+    <rect x="28" y="256" width="104" height="12" rx="2" fill="#168AAD"/>
+  </g>
+  <!-- Seine Riverfront -->
+  <rect y="435" width="800" height="85" fill="#168AAD"/>
+  <ellipse cx="400" cy="472" rx="240" ry="8" fill="#FFE8C2" opacity="0.25"/>
+</svg>

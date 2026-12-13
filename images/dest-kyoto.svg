@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="ky-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#123047"/>
+      <stop offset="55%" stop-color="#287BA1"/>
+      <stop offset="100%" stop-color="#FAD9DF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#ky-sky)"/>
+  <circle cx="585" cy="145" r="45" fill="#FFF3F5"/>
+  <path d="M0 375 Q220 275 460 345 T800 320 L800 520 L0 520 Z" fill="#1B4666"/>
+  <!-- Five-Tier Pagoda -->
+  <g transform="translate(275, 110)" fill="#123047">
+    <rect x="44" y="0" width="6" height="35"/>
+    <polygon points="20,45 74,45 47,26"/>
+    <rect x="30" y="45" width="34" height="32" fill="#E8EFF5"/>
+    <polygon points="10,85 84,85 47,64"/>
+    <rect x="26" y="85" width="42" height="36" fill="#FFFFFF"/>
+    <polygon points="0,130 94,130 47,108"/>
+    <rect x="22" y="130" width="50" height="40" fill="#E8EFF5"/>
+    <polygon points="-10,180 104,180 47,156"/>
+    <rect x="18" y="180" width="58" height="48" fill="#FFFFFF"/>
+    <polygon points="-20,238 114,238 47,212"/>
+    <rect x="14" y="238" width="66" height="85" fill="#123047"/>
+  </g>
+  <!-- Sakura Blossom Canopy -->
+  <circle cx="115" cy="400" r="85" fill="#F7B2C4" opacity="0.88"/>
+  <circle cx="195" cy="435" r="65" fill="#FDE0E7" opacity="0.9"/>
+  <circle cx="685" cy="415" r="90" fill="#F7B2C4" opacity="0.85"/>
+  <rect y="465" width="800" height="55" fill="#0F293D"/>
+</svg>

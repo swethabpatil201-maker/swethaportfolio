@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="b-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#168AAD"/>
+      <stop offset="65%" stop-color="#A7E0EE"/>
+      <stop offset="100%" stop-color="#FFF2D6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#b-sky)"/>
+  <circle cx="400" cy="150" r="46" fill="#FFF7D4"/>
+  <!-- Terraced Rice Fields -->
+  <path d="M0 265 Q240 220 500 260 T800 245 L800 520 L0 520 Z" fill="#2A9D8F"/>
+  <path d="M0 315 Q260 270 520 310 T800 295 L800 520 L0 520 Z" fill="#218377"/>
+  <path d="M0 370 Q240 330 500 375 T800 355 L800 520 L0 520 Z" fill="#176B62"/>
+  <path d="M0 430 Q260 390 540 435 T800 415 L800 520 L0 520 Z" fill="#114F4B"/>
+  <!-- Balinese Temple Gate Silhouette -->
+  <g fill="#123047">
+    <polygon points="335,280 372,155 385,155 385,280"/>
+    <polygon points="465,280 428,155 415,155 415,280"/>
+  </g>
+</svg>

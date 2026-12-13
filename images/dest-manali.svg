@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="m-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#123047"/>
+      <stop offset="55%" stop-color="#168AAD"/>
+      <stop offset="100%" stop-color="#EAF6FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#m-sky)"/>
+  <polygon points="0,350 180,135 340,295 510,105 690,280 800,190 800,370 0,370" fill="#1C4969"/>
+  <polygon points="510,105 570,175 525,185 485,165 450,180" fill="#FFFFFF"/>
+  <polygon points="180,135 225,188 185,198 145,185" fill="#FFFFFF"/>
+  <!-- Pine Valley & Winding River -->
+  <path d="M0 345 Q280 315 560 365 T800 340 L800 520 L0 520 Z" fill="#185C54"/>
+  <path d="M350 350 Q420 410 310 520 L430 520 Q505 425 415 350 Z" fill="#23A6C9"/>
+</svg>

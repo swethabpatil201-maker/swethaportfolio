@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Swetha Travels - Explore curated tourist destinations, travel packages, and personalized trip itineraries.">
+  <title>Swetha Travels | Discover Your Next Unforgettable Journey</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Site Header & Navigation -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="Swetha Travels Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </span>
+        Swetha <span>Travels</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+        <a href="explore.html" class="nav-link">Explore</a>
+        <a href="destinations.html" class="nav-link">Destinations</a>
+        <a href="planner.html" class="nav-link">Trip Planner</a>
+        <a href="packages.html" class="nav-link">Packages</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="planner.html" class="btn btn-primary btn-sm nav-cta">Plan Trip</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-badge">✦ Swetha Travels · Curated Indian &amp; Global Escapes</span>
+          <h1 class="hero-title">Explore the World with Confidence &amp; Wonder</h1>
+          <p class="hero-subtitle">
+            Discover sunlit coasts, royal heritage cities, misty mountain valleys, and handcrafted travel packages designed to turn every trip into a timeless story.
+          </p>
+          <div class="hero-actions">
+            <a href="explore.html" class="btn btn-primary">Explore Destinations</a>
+            <a href="planner.html" class="btn btn-outline-white">Plan Your Trip</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>120+</strong>
+              <span>Curated Destinations</span>
+            </div>
+            <div class="hero-stat">
+              <strong>45+</strong>
+              <span>All-Inclusive Packages</span>
+            </div>
+            <div class="hero-stat">
+              <strong>18k+</strong>
+              <span>Happy Travellers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destination Search Bar -->
+    <section class="search-bar-wrapper" aria-label="Destination Search">
+      <div class="container">
+        <div class="search-card">
+          <form class="search-form" action="destinations.html" method="get">
+            <div class="form-field">
+              <label for="search-destination">Destination</label>
+              <input type="text" id="search-destination" name="destination" class="form-control" placeholder="e.g., Santorini, Kerala, Ladakh..." list="destination-suggestions">
+              <datalist id="destination-suggestions">
+                <option value="Jaipur, India">
+                <option value="Kerala Backwaters, India">
+                <option value="Ladakh, India">
+                <option value="Goa, India">
+                <option value="Santorini, Greece">
+                <option value="Swiss Alps, Switzerland">
+                <option value="Kyoto, Japan">
+                <option value="Bali, Indonesia">
+              </datalist>
+            </div>
+            <div class="form-field">
+              <label for="search-checkin">Check-in Date</label>
+              <input type="date" id="search-checkin" name="checkin" class="form-control">
+            </div>
+            <div class="form-field">
+              <label for="search-checkout">Check-out Date</label>
+              <input type="date" id="search-checkout" name="checkout" class="form-control">
+            </div>
+            <div class="form-field">
+              <label for="search-guests">Travellers</label>
+              <select id="search-guests" name="guests" class="form-control">
+                <option value="1">1 Traveller</option>
+                <option value="2" selected>2 Travellers</option>
+                <option value="4">4 Travellers</option>
+                <option value="6">6+ Group</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-navy">Search Trips</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Popular Destinations</span>
+          <h2 class="section-title">Places Travellers Love Right Now</h2>
+          <p class="section-subtitle">From emerald backwaters in India to cliffside sunsets in the Mediterranean, explore our highest-rated getaways.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-media">
+              <img src="images/dest-santorini.svg" alt="Whitewashed cliffside villas and blue domes in Santorini, Greece">
+              <span class="card-badge">International</span>
+              <span class="card-badge-price">From $1,199</span>
+            </div>
+            <div class="card-body">
+              <span class="card-location">Greece · Europe</span>
+              <h3 class="card-title">Santorini Caldera</h3>
+              <p class="card-text">Iconic blue-domed churches, dramatic volcanic cliffs, and unforgettable golden-hour views over the Aegean Sea.</p>
+              <div class="card-footer-actions">
+                <span>6 Days · Coastal</span>
+                <a href="destinations.html#santorini" class="btn btn-outline btn-sm">Explore More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="images/dest-kerala.svg" alt="Traditional wooden houseboat cruising through palm-lined Kerala backwaters">
+              <span class="card-badge card-badge-ocean">India</span>
+              <span class="card-badge-price">From $389</span>
+            </div>
+            <div class="card-body">
+              <span class="card-location">Kerala · South India</span>
+              <h3 class="card-title">Alleppey Backwaters</h3>
+              <p class="card-text">Drift along tranquil emerald canals aboard a traditional houseboat framed by swaying coconut palms and tea hills.</p>
+              <div class="card-footer-actions">
+                <span>5 Days · Serenity</span>
+                <a href="destinations.html#kerala" class="btn btn-outline btn-sm">Explore More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="images/dest-jaipur.svg" alt="Hawa Mahal pink sandstone palace facade in Jaipur, India">
+              <span class="card-badge card-badge-ocean">India</span>
+              <span class="card-badge-price">From $329</span>
+            </div>
+            <div class="card-body">
+              <span class="card-location">Rajasthan · North India</span>
+              <h3 class="card-title">Jaipur Pink City</h3>
+              <p class="card-text">Walk through grand Rajput forts, intricately carved sandstone palaces, and vibrant heritage bazaars.</p>
+              <div class="card-footer-actions">
+                <span>4 Days · Heritage</span>
+                <a href="destinations.html#jaipur" class="btn btn-outline btn-sm">Explore More</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="text-center mt-4">
+          <a href="explore.html" class="btn btn-navy">View All Destinations</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Travel Packages -->
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Featured Travel Packages</span>
+          <h2 class="section-title">Flexible Trips for Every Budget</h2>
+          <p class="section-subtitle">Choose from thoughtfully crafted Budget, Standard, and Premium packages with hotels, transfers, and guided experiences.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card package-card">
+            <div class="card-media">
+              <img src="images/dest-goa.svg" alt="Golden sandy beach with swaying palm trees in Goa">
+              <span class="card-badge">Budget Tier</span>
+            </div>
+            <div class="card-body">
+              <span class="package-tier tier-budget">Budget Escape</span>
+              <h3 class="card-title">Goa Sun &amp; Sand Retreat</h3>
+              <div class="package-price-row">
+                <span class="package-price">$299</span>
+                <span class="package-per">/ person · 4 Days / 3 Nights</span>
+              </div>
+              <ul class="package-features">
+                <li>Beachfront boutique guesthouse stay</li>
+                <li>Old Goa heritage &amp; spice farm tour</li>
+                <li>Sunset Mandovi river cruise</li>
+              </ul>
+              <a href="packages.html" class="btn btn-outline">View Package</a>
+            </div>
+          </article>
+
+          <article class="card package-card featured">
+            <div class="card-media">
+              <img src="images/dest-bali.svg" alt="Emerald terraced rice fields at sunrise in Ubud, Bali">
+              <span class="card-badge card-badge-ocean">Most Popular</span>
+            </div>
+            <div class="card-body">
+              <span class="package-tier tier-standard">Standard Explorer</span>
+              <h3 class="card-title">Bali Island &amp; Rice Terraces</h3>
+              <div class="package-price-row">
+                <span class="package-price">$749</span>
+                <span class="package-per">/ person · 6 Days / 5 Nights</span>
+              </div>
+              <ul class="package-features">
+                <li>4-star Ubud &amp; Seminyak resort stays</li>
+                <li>Tegalalang sunrise &amp; temple circuit</li>
+                <li>Nusa Penida island snorkeling day trip</li>
+              </ul>
+              <a href="packages.html" class="btn btn-primary">Book Package</a>
+            </div>
+          </article>
+
+          <article class="card package-card">
+            <div class="card-media">
+              <img src="images/dest-swiss.svg" alt="Snow-capped Swiss Alps peaks above a turquoise mountain lake">
+              <span class="card-badge">Premium Tier</span>
+            </div>
+            <div class="card-body">
+              <span class="package-tier tier-premium">Premium Luxury</span>
+              <h3 class="card-title">Swiss Alps Scenic Express</h3>
+              <div class="package-price-row">
+                <span class="package-price">$1,599</span>
+                <span class="package-per">/ person · 7 Days / 6 Nights</span>
+              </div>
+              <ul class="package-features">
+                <li>5-star lakeside chalet accommodations</li>
+                <li>First-class Glacier Express panoramic rail</li>
+                <li>Jungfraujoch summit &amp; Lake Lucerne cruise</li>
+              </ul>
+              <a href="packages.html" class="btn btn-navy">Explore Luxury</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Why Choose Us</span>
+          <h2 class="section-title">Travel Smarter with Swetha Travels</h2>
+          <p class="section-subtitle">We blend local expertise, transparent pricing, and thoughtful route planning so your holiday feels effortless.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🧭</div>
+            <h3>Handpicked Routes</h3>
+            <p>Every itinerary is researched for optimal travel times, scenic stops, and authentic local experiences.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">💎</div>
+            <h3>Transparent Pricing</h3>
+            <p>Clear Budget, Standard, and Premium tiers with zero hidden fees—know exactly what is included upfront.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🏨</div>
+            <h3>Verified Stays</h3>
+            <p>Partnered with cozy boutique stays, heritage palaces, and trusted beachfront resorts across the globe.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">💬</div>
+            <h3>24/7 Trip Guidance</h3>
+            <p>Dedicated destination planners ready to help customize dates, group sizes, and attraction highlights.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Traveller Stories</span>
+          <h2 class="section-title">Loved by Explorers Worldwide</h2>
+          <p class="section-subtitle">Real memories shared by travellers who planned their journeys with Swetha Travels.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="testimonial-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-quote">"Our Kerala backwaters and Munnar itinerary was paced to perfection. Waking up on the houseboat surrounded by misty palms felt surreal!"</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">AS</div>
+              <div>
+                <strong>Aarav Sharma</strong>
+                <span>Kerala Explorer Package</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-quote">"Santorini had always been on our bucket list. Swetha Travels' Caldera recommendations helped us catch the quietest sunset spots."</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">EM</div>
+              <div>
+                <strong>Elena Martinez</strong>
+                <span>Santorini Caldera Escape</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-quote">"From Pangong Lake in Ladakh to Jaipur's palaces, the trip planner layout made organizing our family vacation effortless."</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">NP</div>
+              <div>
+                <strong>Neha Patel</strong>
+                <span>Custom Himalayan Tour</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2>Ready to Map Your Next Adventure?</h2>
+            <p>Customize your travel dates, destination preferences, and group size in under two minutes with our Trip Planner.</p>
+          </div>
+          <a href="planner.html" class="btn btn-white">Start Planning Now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+              </svg>
+            </span>
+            Swetha <span>Travels</span>
+          </a>
+          <p>Your trusted companion for discovering iconic Indian heritage, serene coastlines, and unforgettable international adventures.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore Places</a></li>
+            <li><a href="destinations.html">Destinations Guide</a></li>
+            <li><a href="planner.html">Trip Planner</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="packages.html">Travel Packages</a></li>
+            <li><a href="about.html">About Swetha Travels</a></li>
+            <li><a href="contact.html">Contact Support</a></li>
+            <li><a href="destinations.html#photo-gallery">Travel Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="footer-links">
+            <li>42 Marina Bay Plaza, Mumbai, IN</li>
+            <li>hello@swethatravels-guide.com</li>
+            <li>+91 98765 43210</li>
+            <li>Mon – Sat: 9:00 AM – 7:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Swetha Travels. All rights reserved. Crafted with HTML5 &amp; CSS3.</p>
+        <p>Ocean-Inspired Travel Planning Experience</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse Budget, Standard, and Premium travel packages with pricing, duration, and included activities on Swetha Travels.">
+  <title>Travel Packages | Swetha Travels</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="Swetha Travels Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </span>
+        Swetha <span>Travels</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="explore.html" class="nav-link">Explore</a>
+        <a href="destinations.html" class="nav-link">Destinations</a>
+        <a href="planner.html" class="nav-link">Trip Planner</a>
+        <a href="packages.html" class="nav-link active" aria-current="page">Packages</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="planner.html" class="btn btn-primary btn-sm nav-cta">Plan Trip</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container page-banner-inner">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Travel Packages</span>
+        </div>
+        <h1>Curated Travel Packages</h1>
+        <p>Select from thoughtfully priced Budget, Standard, and Premium packages complete with stays, sightseeing, and local transfers.</p>
+      </div>
+    </section>
+
+    <!-- Package Tier Quick Links -->
+    <section class="section" style="padding-bottom: 1rem;">
+      <div class="container">
+        <div class="anchor-pills">
+          <a href="#budget-packages" class="anchor-pill">Budget Packages</a>
+          <a href="#standard-packages" class="anchor-pill">Standard Packages</a>
+          <a href="#premium-packages" class="anchor-pill">Premium Packages</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Packages Grid -->
+    <section class="section" style="padding-top: 1.5rem;">
+      <div class="container">
+        <!-- Budget Tier -->
+        <div id="budget-packages" class="section-header" style="margin-bottom: 2rem;">
+          <span class="section-eyebrow">Smart Value</span>
+          <h2 class="section-title">Budget Packages</h2>
+          <p class="section-subtitle">Affordable escapes crafted for students, solo explorers, and weekend travellers.</p>
+        </div>
+
+        <div class="grid-2" style="margin-bottom: 4rem;">
+          <article class="card package-card">
+            <div class="card-media">
+              <img src="images/dest-goa.svg" alt="Palm-lined Goa beach at golden hour">
+              <span class="card-badge">4 Days / 3 Nights</span>
+            </div>
+            <div class="card-body">
+              <span class="package-tier tier-budget">Budget</span>
+              <h3 class="card-title">Goa Coastal Backpacker</h3>
+              <div class="package-price-row">
+                <span class="package-price">$299</span>
+                <span class="package-per">/ person · All taxes included</span>
+              </div>
+              <ul class="package-features">
+                <li>3 nights at a clean beachfront boutique guesthouse</li>
+                <li>Daily coastal breakfast &amp; airport shuttle</li>
+                <li>Guided Fontainhas heritage walk &amp; spice farm visit</li>
+                <li>Sunset Mandovi boat cruise &amp; beach shack voucher</li>
+              </ul>
+              <a href="#booking-modal" class="btn btn-outline">Book Now</a>
+            </div>
+          </article>
+
+          <article class="card package-card">
+            <div class="card-media">
+              <img src="images/dest-jaipur.svg" alt="Hawa Mahal sandstone palace in Jaipur">
+              <span class="card-badge">4 Days / 3 Nights</span>
+            </div>
+            <div class="card-body">
+              <span class="package-tier tier-budget">Budget</span>
+              <h3 class="card-title">Jaipur Royal Heritage Trail</h3>
+              <div class="package-price-row">
+                <span class="package-price">$329</span>
+                <span class="package-per">/ person · All taxes included</span>
+              </div>
+              <ul class="package-features">
+                <li>3 nights at a charming Pink City heritage haveli</li>
+                <li>Amer Fort &amp; Hawa Mahal guided sightseeing tour</li>
+                <li>City Palace &amp; Jantar Mantar entry passes included</li>
+                <li>Traditional Rajasthani cultural dinner evening</li>
+              </ul>
+              <a href="#booking-modal" class="btn btn-outline">Book Now</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Standard Tier -->
+        <div id="standard-packages" class="section-header" style="margin-bottom: 2rem;">
+          <span class="section-eyebrow">Most Popular</span>
+          <h2 class="section-title">Standard Packages</h2>
+          <p class="section-subtitle">Balanced comfort, 4-star stays, and unforgettable signature experiences.</p>
+        </div>
+
+        <div class="grid-2" style="margin-bottom: 4rem;">
+          <article class="card package-card featured">
+            <div class="card-media">
+              <img src="images/dest-kerala.svg" alt="Wooden houseboat floating on emerald Kerala backwaters">
+              <span class="card-badge card-badge-ocean">5 Days / 4 Nights</span>
+            </div>
+            <div class="card-body">
+              <span class="package-tier tier-standard">Standard · Best Seller</span>
+              <h3 class="card-title">Kerala Backwaters &amp; Tea Hills</h3>
+              <div class="package-price-row">
+                <span class="package-price">$549</span>
+                <span class="package-per">/ person · Breakfast &amp; houseboat meals</span>
+              </div>
+              <ul class="package-features">
+                <li>2 nights in Munnar mountain resort + 1 night Kochi stay</li>
+                <li>1 full-day &amp; overnight private Alleppey houseboat</li>
+                <li>Guided tea plantation &amp; Eravikulam park excursion</li>
+                <li>Private AC sedan transfers across all destinations</li>
+              </ul>
+              <a href="#booking-modal" class="btn btn-primary">Book Now</a>
+            </div>
+          </article>
+
+          <article class="card package-card featured">
+            <div class="card-media">
+              <img src="images/dest-bali.svg" alt="Emerald terraced rice fields in Bali at sunrise">
+              <span class="card-badge card-badge-ocean">6 Days / 5 Nights</span>
+            </div>
+            <div class="card-body">
+              <span class="package-tier tier-standard">Standard</span>
+              <h3 class="card-title">Bali Island &amp; Cultural Escape</h3>
+              <div class="package-price-row">
+                <span class="package-price">$749</span>
+                <span class="package-per">/ person · Daily breakfast included</span>
+              </div>
+              <ul class="package-features">
+                <li>5 nights split between Ubud jungle villa &amp; Seminyak</li>
+                <li>Tegalalang rice terrace &amp; Uluwatu sunset temple tour</li>
+                <li>Nusa Penida speedboat &amp; coral snorkeling trip</li>
+                <li>Complimentary Balinese spa relaxation session</li>
+              </ul>
+              <a href="#booking-modal" class="btn btn-primary">Book Now</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Premium Tier -->
+        <div id="premium-packages" class="section-header" style="margin-bottom: 2rem;">
+          <span class="section-eyebrow">Luxury Collection</span>
+          <h2 class="section-title">Premium Packages</h2>
+          <p class="section-subtitle">Five-star hospitality, private excursions, and iconic bucket-list journeys.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card package-card">
+            <div class="card-media">
+              <img src="images/dest-santorini.svg" alt="Whitewashed villas and blue domes overlooking Santorini caldera">
+              <span class="card-badge">6 Days / 5 Nights</span>
+            </div>
+            <div class="card-body">
+              <span class="package-tier tier-premium">Premium</span>
+              <h3 class="card-title">Santorini Caldera Luxury</h3>
+              <div class="package-price-row">
+                <span class="package-price">$1,299</span>
+                <span class="package-per">/ person · Cliffside suites</span>
+              </div>
+              <ul class="package-features">
+                <li>5 nights in an Oia cliffside suite with caldera pool</li>
+                <li>Private sunset catamaran cruise with Aegean dinner</li>
+                <li>Guided Santorini vineyard tasting &amp; Akrotiri tour</li>
+                <li>VIP ferry &amp; private island chauffeur transfers</li>
+              </ul>
+              <a href="#booking-modal" class="btn btn-navy">Book Now</a>
+            </div>
+          </article>
+
+          <article class="card package-card">
+            <div class="card-media">
+              <img src="images/dest-swiss.svg" alt="Turquoise alpine lake and snow-covered Swiss Alps peaks">
+              <span class="card-badge">7 Days / 6 Nights</span>
+            </div>
+            <div class="card-body">
+              <span class="package-tier tier-premium">Premium</span>
+              <h3 class="card-title">Swiss Alps Grand Panorama</h3>
+              <div class="package-price-row">
+                <span class="package-price">$1,599</span>
+                <span class="package-per">/ person · First-class Swiss rail</span>
+              </div>
+              <ul class="package-features">
+                <li>6 nights in 5-star Lucerne, Interlaken &amp; Zermatt hotels</li>
+                <li>First-class Swiss Travel Pass &amp; Glacier Express seats</li>
+                <li>Jungfraujoch Top of Europe &amp; Gornergrat cogwheel rides</li>
+                <li>Private Lake Lucerne steamboat twilight cruise</li>
+              </ul>
+              <a href="#booking-modal" class="btn btn-navy">Book Now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pure-CSS :target Booking Confirmation Modal (No JavaScript) -->
+  <div id="booking-modal" class="css-modal" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+    <div class="css-modal-dialog">
+      <span class="section-eyebrow">Reservation Request</span>
+      <h3 id="booking-modal-title">Ready to Lock In Your Trip?</h3>
+      <p>Customize your exact travel dates and traveller count in our Trip Planner, or contact our team directly to finalize your reservation.</p>
+      <div class="css-modal-actions">
+        <a href="planner.html" class="btn btn-primary btn-sm">Customize Dates</a>
+        <a href="contact.html" class="btn btn-navy btn-sm">Contact Agent</a>
+        <a href="#" class="btn btn-outline btn-sm">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+              </svg>
+            </span>
+            Swetha <span>Travels</span>
+          </a>
+          <p>Your trusted companion for discovering iconic Indian heritage, serene coastlines, and unforgettable international adventures.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore Places</a></li>
+            <li><a href="destinations.html">Destinations Guide</a></li>
+            <li><a href="planner.html">Trip Planner</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="packages.html">Travel Packages</a></li>
+            <li><a href="about.html">About Swetha Travels</a></li>
+            <li><a href="contact.html">Contact Support</a></li>
+            <li><a href="destinations.html#photo-gallery">Travel Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="footer-links">
+            <li>42 Marina Bay Plaza, Mumbai, IN</li>
+            <li>hello@swethatravels-guide.com</li>
+            <li>+91 98765 43210</li>
+            <li>Mon – Sat: 9:00 AM – 7:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Swetha Travels. All rights reserved. Crafted with HTML5 &amp; CSS3.</p>
+        <p>Ocean-Inspired Travel Planning Experience</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
